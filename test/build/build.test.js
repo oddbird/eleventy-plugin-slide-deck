@@ -20,8 +20,9 @@ const tidy = (html) => html
 
 const getSlides = (html) =>
   (html.match(/<slide-item[\s\S]*?<\/slide-item>/g) || [])
-    .map((slide) => ({
-      id: slide.match(/\sid="([^"]+)"/)?.[1],
+    .map((slide, index) => ({
+      // The error slide renders no id, so fall back to the position.
+      id: slide.match(/\sid="([^"]+)"/)?.[1] ?? `#${index + 1}`,
       html: tidy(slide),
     }));
 

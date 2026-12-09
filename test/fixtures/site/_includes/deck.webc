@@ -1,0 +1,1 @@
+<build-deck webc:nokeep :@slides="this.slideDeck"></build-deck>

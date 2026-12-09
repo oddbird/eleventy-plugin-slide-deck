@@ -1,0 +1,12 @@
+---
+layout: deck.webc
+---
+
+Intro text for the page.
+
+<!-- @slide
+id: deck-default
+title: From a deck file
+-->
+
+Speaker notes in _markdown_.

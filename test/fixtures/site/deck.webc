@@ -3,5 +3,23 @@ slides:
   - id: default
     title: Hello World
     md: A paragraph of **markdown**.
+  - id: code
+    title: Some code
+    css: |
+      a { color: red; }
+  - id: split
+    img: photo.jpg
+    alt: A photo
+    title: Image and text
+  - id: image
+    img: photo.jpg
+    alt: A photo
+    credit: Photo by _Mia_
+  - id: quote
+    quote: Slides are good.
+    name: Mia
+    source: A Talk
+  - id: error
+    caption: A slide with no layout
 ---
 <build-deck webc:nokeep :@slides="this.slideDeck"></build-deck>
