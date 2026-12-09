@@ -1,3 +1,9 @@
+## UNRELEASED
+
+- Internal: Publish to npm with trusted publishing (OIDC)
+  in place of a long-lived npm token.
+  Releases now include provenance.
+
 ## v0.10.1 - 2026-11-09
 
 - Fix: Unescape all HTML code comments, not just the first one in a slide.
