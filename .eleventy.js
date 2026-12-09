@@ -46,7 +46,7 @@ export default async function(eleventyConfig) {
   eleventyConfig.addPlugin(pluginWebc, {
     components: [
       'components/**/*.webc',
-      'test/_includes/**/*.webc',
+      'demo/_includes/**/*.webc',
     ],
   });
 
@@ -67,13 +67,13 @@ export default async function(eleventyConfig) {
   });
 
   eleventyConfig.addPassthroughCopy({
-    './test/_css': 'css',
-    './test/_fonts': 'fonts',
+    './demo/_css': 'css',
+    './demo/_fonts': 'fonts',
   });
 
   return {
     dir: {
-      input: 'test',
+      input: 'demo',
       layouts: '_layouts',
     }
   }
