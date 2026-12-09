@@ -1,7 +1,9 @@
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { slideDataParser } from '../../utils/slides.js';
 
-const fixture = (name) => `test/fixtures/parser/${name}`;
+const fixture = (name) =>
+  path.join(import.meta.dirname, '../fixtures/parser', name);
 
 describe('slideDataParser', () => {
   it('reads each @slide comment, with the markdown after it as note', () => {

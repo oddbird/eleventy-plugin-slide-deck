@@ -1,4 +1,5 @@
 ---
+layout: deck.webc
 slides:
   - id: default
     title: Hello World
@@ -22,4 +23,3 @@ slides:
   - id: error
     caption: A slide with no layout
 ---
-<build-deck webc:nokeep :@slides="this.slideDeck"></build-deck>

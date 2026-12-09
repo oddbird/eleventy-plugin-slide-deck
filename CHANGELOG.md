@@ -7,12 +7,12 @@
   Repository tool files (such as `.github/` and `.vscode/`)
   are no longer in the npm package.
 - Fix: `<error-slide>` sets the slide `id`, like the other slide layouts.
-- Fix: Document the `@ignore` comment in `*.slides` and `*.deck` files.
 - Internal: Add Vitest unit tests and build snapshot tests,
   and run them in CI.
   The demo site moves from `test/` to `demo/`.
 - Internal: Update dev dependencies,
-  and use Node 26 for development and publishing
+  and use Node 26 for development and publishing.
+- Docs: Document the `@ignore` comment in `*.slides` and `*.deck` files.
 
 ## v0.10.1 - 2026-11-09
 

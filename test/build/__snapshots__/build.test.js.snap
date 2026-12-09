@@ -138,3 +138,51 @@ From a deck file
 </div>
 </slide-item>"
 `;
+
+exports[`renders the deck around the slides 1`] = `
+"<slide-deck id="slides" slide-view="article">
+<!-- slide -->
+<!-- slide -->
+<!-- slide -->
+<!-- slide -->
+<!-- slide -->
+<!-- slide -->
+    <dialog slot="control-panel" id="slide-controls">
+  <div slide-dialog="header">
+    <strong>SlideDeck Controls</strong>
+    <form method="dialog">
+      <button close-dialog>close</button>
+    </form>
+  </div>
+  <div slide-dialog="contents">
+    <h2>View</h2>
+    <button set-view="slideshow">slideshow</button>
+    <button set-view="grid">thumbnails</button>
+    <button set-view="article">article</button>
+    <button set-view="speaker">speaker</button>
+    <details slide-shortcuts>
+      <summary>Keyboard shortcuts</summary>
+      <dl>
+        <dt><kbd>cmd/ctrl-k</kbd>:</dt>
+        <dd>Toggle this control dialog</dd>
+        <dt><kbd>cmd/ctrl-shift-enter</kbd>:</dt>
+        <dd>
+          <button slide-event="start">Start</button>
+          presentation (from first slide)
+        </dd>
+        <dt><kbd>cmd/ctrl-enter</kbd>:</dt>
+        <dd>
+          <button slide-event="resume">Resume</button>
+          presentation (from active slide)
+        </dd>
+        <dt><kbd>alt-enter</kbd>:</dt>
+        <dd>
+          <button slide-event="join-as-speaker">Join</button>
+          in speaker view (following active slide)
+        </dd>
+      </dl>
+    </details>
+  </div>
+</dialog>
+</slide-deck>"
+`;
