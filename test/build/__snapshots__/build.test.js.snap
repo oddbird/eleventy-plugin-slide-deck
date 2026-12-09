@@ -1,0 +1,20 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`build output /deck/ > renders slide default 1`] = `
+"<slide-item id="default" slide-item="container">
+  <figure slide-canvas="default">
+    <div slide-content="default">
+  <h2 slide-title="main">
+Hello World
+</h2>
+<div slide-md><p>A paragraph of <strong>markdown</strong>.</p>
+</div>
+</div>
+    <slide-caption-wrapper>
+      <button to-slide slide-focus-button>
+        <visually-hidden>focus slide </visually-hidden>
+      </button>
+    </slide-caption-wrapper>
+  </figure>
+</slide-item>"
+`;

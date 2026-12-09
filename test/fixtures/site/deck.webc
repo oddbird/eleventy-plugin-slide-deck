@@ -1,0 +1,7 @@
+---
+slides:
+  - id: default
+    title: Hello World
+    md: A paragraph of **markdown**.
+---
+<build-deck webc:nokeep :@slides="this.slideDeck"></build-deck>
