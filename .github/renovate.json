@@ -1,0 +1,31 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:best-practices", "group:all", "schedule:weekly"],
+  "timezone": "America/New_York",
+  "separateMajorMinor": true,
+  "osvVulnerabilityAlerts": true,
+  "packageRules": [
+    {
+      "description": "This is a published library, not an app: keep ranges on runtime dependencies so consumers can dedupe, but raise the lower bound when a new version lands",
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["dependencies"],
+      "rangeStrategy": "bump"
+    },
+    {
+      "description": "Split major updates out of the grouped PR, one PR per dependency, so a single red major cannot hold up the rest",
+      "matchUpdateTypes": ["major"],
+      "groupName": null
+    },
+    {
+      "description": "Node is declared in .nvmrc and in the publish workflow. Keeping it out of the grouped PR gives it a branch holding every declaration, and its own checkbox on the dashboard.",
+      "matchDepNames": ["node"],
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "groupName": null
+    },
+    {
+      "description": "Keep Node on an LTS line. Raise this when the next even-numbered major becomes LTS.",
+      "matchDepNames": ["node"],
+      "allowedVersions": "<27"
+    }
+  ]
+}
