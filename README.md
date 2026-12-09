@@ -127,6 +127,28 @@ will be used for speaker notes
 (the `slide.note` property described below).
 ```
 
+Speaker notes continue until the next comment
+that starts with `@slide` or `@ignore`.
+Use an `@ignore` comment
+to add text that is not part of any slide,
+such as a section heading in your source file:
+
+```md
+<!-- @slide
+title: The last slide in a section
+-->
+
+Speaker notes for this slide end here.
+
+<!-- @ignore
+Section two: everything in this comment is ignored
+-->
+
+<!-- @slide
+title: The first slide in section two
+-->
+```
+
 The `*.deck` template language allows template front-matter
 using the same syntax as any other Eleventy template language.
 Slides are added to the data cascade,

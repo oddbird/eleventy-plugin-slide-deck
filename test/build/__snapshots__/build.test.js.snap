@@ -1,28 +1,5 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`build output /deck/ > renders slide #6 1`] = `
-"<slide-item slide-item="container">
-  <figure slide-canvas="error">
-    <div slide-content="default">
-  <h2 slide-title="main">
-Error…
-</h2>
-<div slide-webc><pre>{
-	"id": "error",
-	"caption": "A slide with no layout"
-}</pre>
-      </div>
-</div>
-    <slide-caption-wrapper>
-      <figcaption slide-caption>A slide with no layout</figcaption>
-      <button to-slide slide-focus-button>
-        <visually-hidden>focus slide </visually-hidden>
-      </button>
-    </slide-caption-wrapper>
-  </figure>
-</slide-item>"
-`;
-
 exports[`build output /deck/ > renders slide code 1`] = `
 "<slide-item content-type="code" id="code" slide-item="container">
   <figure slide-canvas>
@@ -52,6 +29,29 @@ Hello World
 </div>
 </div>
     <slide-caption-wrapper>
+      <button to-slide slide-focus-button>
+        <visually-hidden>focus slide </visually-hidden>
+      </button>
+    </slide-caption-wrapper>
+  </figure>
+</slide-item>"
+`;
+
+exports[`build output /deck/ > renders slide error 1`] = `
+"<slide-item id="error" slide-item="container">
+  <figure slide-canvas="error">
+    <div slide-content="default">
+  <h2 slide-title="main">
+Error…
+</h2>
+<div slide-webc><pre>{
+	"id": "error",
+	"caption": "A slide with no layout"
+}</pre>
+      </div>
+</div>
+    <slide-caption-wrapper>
+      <figcaption slide-caption>A slide with no layout</figcaption>
       <button to-slide slide-focus-button>
         <visually-hidden>focus slide </visually-hidden>
       </button>

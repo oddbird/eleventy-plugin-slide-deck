@@ -17,6 +17,7 @@
 </script>
 
 <slide-item
+  :id="this.slide?.id"
   @canvas-type="error"
   :@slide="buildSlideContent(this.slide)"
   :@caption="this.slide?.caption"

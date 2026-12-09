@@ -6,6 +6,8 @@
 - Fix: Publish only the plugin files.
   Repository tool files (such as `.github/` and `.vscode/`)
   are no longer in the npm package.
+- Fix: `<error-slide>` sets the slide `id`, like the other slide layouts.
+- Fix: Document the `@ignore` comment in `*.slides` and `*.deck` files.
 - Internal: Add Vitest unit tests and build snapshot tests,
   and run them in CI.
   The demo site moves from `test/` to `demo/`.
