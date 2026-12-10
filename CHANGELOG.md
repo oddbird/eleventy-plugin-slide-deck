@@ -12,6 +12,9 @@
   The demo site moves from `test/` to `demo/`.
 - Internal: Update dev dependencies,
   and use Node 26 for development and publishing.
+- Internal: Publish to npm with trusted publishing (OIDC)
+  in place of a long-lived npm token.
+  Releases now include provenance.
 - Docs: Document the `@ignore` comment in `*.slides` and `*.deck` files.
 
 ## v0.10.1 - 2026-11-09
