@@ -1,8 +1,21 @@
 ## UNRELEASED
 
+- Fix: Add `markdown-it` to the package dependencies.
+  The plugin imports it, but it was only installed
+  as a dependency of another package.
+- Fix: Publish only the plugin files.
+  Repository tool files (such as `.github/` and `.vscode/`)
+  are no longer in the npm package.
+- Fix: `<error-slide>` sets the slide `id`, like the other slide layouts.
+- Internal: Add Vitest unit tests and build snapshot tests,
+  and run them in CI.
+  The demo site moves from `test/` to `demo/`.
+- Internal: Update dev dependencies,
+  and use Node 26 for development and publishing.
 - Internal: Publish to npm with trusted publishing (OIDC)
   in place of a long-lived npm token.
   Releases now include provenance.
+- Docs: Document the `@ignore` comment in `*.slides` and `*.deck` files.
 
 ## v0.10.1 - 2026-11-09
 

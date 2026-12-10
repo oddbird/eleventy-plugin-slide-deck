@@ -1,0 +1,20 @@
+<!-- @slide
+title: First
+-->
+
+Notes for the _first_ slide.
+
+<!-- @ignore -->
+Text that is not in the notes.
+
+<!-- @slide
+title: Second
+html: |
+  <!-- one --\>
+  <p>Text</p>
+  <!-- two --\>
+code: |
+  <!-- three --\>
+-->
+
+Notes for the second slide.

@@ -4,12 +4,20 @@
   "version": "0.10.1",
   "type": "module",
   "main": "index.js",
+  "files": [
+    "index.js",
+    "utils/",
+    "components/",
+    "CHANGELOG.md"
+  ],
   "publishConfig": {
     "access": "public"
   },
   "scripts": {
     "build": "npx @11ty/eleventy",
-    "serve": "npx @11ty/eleventy --serve"
+    "serve": "npx @11ty/eleventy --serve",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "repository": {
     "type": "git",
@@ -29,7 +37,8 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "@oddbird/browser-support": "^0.1.2",
     "@oddbird/slide-deck": "^0.2.1",
-    "doxray": "^0.11.0"
+    "doxray": "^0.11.0",
+    "markdown-it": "^14.3.3"
   },
   "devDependencies": {
     "@11ty/eleventy": "3.1.8",
@@ -37,6 +46,7 @@
     "@11ty/eleventy-plugin-webc": "0.11.2",
     "js-yaml": "5.6.0",
     "lite-youtube-embed": "0.4.0",
-    "markdown-it-mark": "4.0.0"
+    "markdown-it-mark": "4.0.0",
+    "vitest": "5.1.2"
   }
 }
