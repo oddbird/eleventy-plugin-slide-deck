@@ -1,6 +1,6 @@
 <script webc:setup>
   const buildSlideContent = (slide) => {
-    errorSlide = { title: 'Error…' };
+    const errorSlide = { title: 'Error…' };
 
     if (slide) {
       errorSlide.webc = `

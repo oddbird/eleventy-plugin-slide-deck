@@ -1,96 +1,89 @@
-<script webc:setup>
-  // Give each layout its own copy of the slide. Some layouts set
-  // properties on the slide that they render (such as `cite`),
-  // and the same slide data can render on more than one page.
-  const ownSlide = (slide) => ({ ...slide });
-</script>
-
 <todo-slide
   webc:if="this.slide.layout === 'todo'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></todo-slide>
 
 <blank-slide
   webc:elseif="this.slide.layout === 'blank'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></blank-slide>
 
 <event-slide
   webc:if="this.slide.layout === 'event'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></event-slide>
 
 <demo-slide
   webc:elseif="this.slide.layout === 'demo'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></demo-slide>
 
 <support-slide
   webc:elseif="this.slide.layout === 'support'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></support-slide>
 
 <embed-slide
   webc:elseif="this.slide.layout === 'embed'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></embed-slide>
 
 <quote-slide
   webc:elseif="this.slide.layout === 'quote'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></quote-slide>
 
 <pen-slide
   webc:elseif="this.slide.layout === 'pen'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></pen-slide>
 
 <code-slide
   webc:elseif="this.slide.layout === 'code'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></code-slide>
 
 <source-slide
   webc:elseif="this.slide.layout === 'source'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></source-slide>
 
 <url-slide
   webc:elseif="this.slide.layout === 'url'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></url-slide>
 
 <split-slide
   webc:elseif="this.slide.layout === 'split'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></split-slide>
 
 <img-slide
   webc:elseif="this.slide.layout === 'image'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></img-slide>
 
 <default-slide
   webc:elseif="this.slide.layout === 'default'"
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></default-slide>
 
 <error-slide
   webc:else
   webc:nokeep
-  :@slide="ownSlide(this.slide)"
+  :@slide="this.slide"
 ></error-slide>

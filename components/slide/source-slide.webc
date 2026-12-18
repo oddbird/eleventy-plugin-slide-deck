@@ -1,5 +1,7 @@
 <script webc:setup>
   const buildSrcSlide = (slide) => {
+    // Work on a copy: the same slide data can render on more than one page.
+    slide = { ...slide };
     if (!slide.title) {
       const title = slide.source || slide.name;
 

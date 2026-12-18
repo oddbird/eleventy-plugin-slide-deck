@@ -77,6 +77,8 @@
   }
 
   const buildEmbedSlide = (slide) => {
+    // Work on a copy: the same slide data can render on more than one page.
+    slide = { ...slide };
     slide.embed = penEmbed(slide);
     slide.cite = cite(slide);
     return slide;

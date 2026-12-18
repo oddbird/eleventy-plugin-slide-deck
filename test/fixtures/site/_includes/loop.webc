@@ -1,8 +1,8 @@
 <!-- The custom loop from the README, without <build-deck>.
-  `srcDoc` is the page that shared-copy.webc paginates over. -->
-<template
-  webc:nokeep
-  webc:for="slide of (this.slideDeck || this.srcDoc.data.slideDeck)"
->
+  The slide data is printed before and after the slides render,
+  so the test can find any change to it. -->
+<pre data-before @raw="JSON.stringify(this.slideDeck)"></pre>
+<template webc:nokeep webc:for="slide of this.slideDeck">
   <render-slide webc:nokeep :@slide="slide"></render-slide>
 </template>
+<pre data-after @raw="JSON.stringify(this.slideDeck)"></pre>
