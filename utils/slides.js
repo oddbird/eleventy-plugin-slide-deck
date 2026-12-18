@@ -67,7 +67,7 @@ const slideType = (slide) => {
   if (slide.quote) return 'quote';
   if (slide.pen) return 'pen';
   if (
-    slide.code
+    slide.code || slide.diff
     || slide.html || slide.css || slide.js || slide.scss
     || slide['diff-html'] || slide['diff-css']
     || slide['diff-js'] || slide['diff-scss']
@@ -117,9 +117,10 @@ export const buildSlides = ({slides, knownSlides, knownSeries, buildFn}) =>
       : item.series || [item];
 
     const merged = expanded.map((item) => {
+      // Work on a copy: page slides and known series are shared data.
       let slide = (item.known)
         ? mergeFromSource(knownSlides, item, 'known')
-        : item;
+        : { ...item };
 
       if (typeof buildFn === 'function') slide = buildFn(slide);
       if (!slide.layout) slide.layout = slideType(slide);

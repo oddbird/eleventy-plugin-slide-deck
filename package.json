@@ -1,7 +1,7 @@
 {
   "name": "@oddbird/eleventy-plugin-slide-deck",
   "description": "Build customizable presentations in eleventy",
-  "version": "0.10.1",
+  "version": "0.11.0",
   "type": "module",
   "main": "index.js",
   "files": [
@@ -48,5 +48,8 @@
     "lite-youtube-embed": "0.4.0",
     "markdown-it-mark": "4.0.0",
     "vitest": "5.1.2"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }

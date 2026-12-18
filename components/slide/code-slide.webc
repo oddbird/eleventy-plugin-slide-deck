@@ -4,7 +4,7 @@
     'css', 'diff-css',
     'scss', 'diff-scss',
     'js', 'diff-js',
-    'code',
+    'code', 'diff',
   ];
 
   const escapeHtml = (str) => {

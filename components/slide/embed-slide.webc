@@ -6,6 +6,7 @@
   :@cite="this.slide.cite"
   :@note="this.slide.note"
   :style="slideStyles(this.slide)"
+  :@slide="this.slide"
 >
   <video
     webc:if="this.slide.video"

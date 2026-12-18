@@ -1,0 +1,21 @@
+---
+layout: loop.webc
+slides:
+  - id: pen
+    title: A pen
+    pen: https://codepen.io/a/pen/b
+  - id: demo
+    title: A demo
+    demo: https://example.com/demo/
+  - id: todo
+    todo: Write this slide
+  - id: source
+    name: Mia
+    source: A Talk
+    avatar: photo.jpg
+  - id: caniuse
+    caniuse: css-grid
+  - id: url
+    url: https://example.com/
+    source: Example
+---

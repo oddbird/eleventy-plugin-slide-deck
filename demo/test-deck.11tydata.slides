@@ -271,6 +271,14 @@ Support for
 properties for code slides.
 
 <!-- @slide
+diff: |
+  + Support for generic `diff` slides
+-->
+
+Support for `slide.diff`
+without another language attached.
+
+<!-- @slide
 escapeHtml: true
 lang: www-styles
 code: |

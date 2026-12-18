@@ -4,6 +4,7 @@
   :id="this.slide.id"
   :@caption="this.slide.caption"
   :@note="this.slide.note"
+  :@slide="this.slide"
 >
   <slide-quote-marker>
     <img

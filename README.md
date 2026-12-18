@@ -218,6 +218,7 @@ that accept a variety of properties:
   - `slide.<language>` and `slide.diff-<language>`
     for `html`, `css`, `scss`, and `js`
   - or `slide.code` and `slide.lang` for any other languages
+  - `slide.diff` for generic diffs
 - `<support-slide>`
   - `slide.caniuse` feature id for CanIUse
   - `slide.support` feature id for Baseline

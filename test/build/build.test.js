@@ -19,8 +19,9 @@ const pages = Object.fromEntries(
 // Snapshot names come from the build output, so a missing page or slide
 // does not fail a snapshot (Vitest only writes a new one).
 const expected = {
-  '/deck/': ['default', 'code', 'split', 'image', 'quote', 'error'],
+  '/deck/': ['default', 'code', 'diff', 'split', 'image', 'quote', 'error'],
   '/talk/': ['deck-default'],
+  '/shared/': ['pen', 'demo', 'todo', 'source', 'caniuse', 'url'],
 };
 
 const slideItem = /<slide-item\b[\s\S]*?<\/slide-item>/g;
@@ -51,6 +52,16 @@ it('builds each fixture page with the expected slides', () => {
   );
 
   expect(built).toEqual(expected);
+});
+
+// #50: a layout must not change the slide data that it renders.
+// The fixture prints the data before and after the slides render.
+it('leaves the slide data unchanged after rendering', () => {
+  const data = (name) => JSON.parse(pages['/shared/'].match(
+    new RegExp(`<pre data-${name}>(.*?)</pre>`, 's')
+  )[1]);
+
+  expect(data('after')).toEqual(data('before'));
 });
 
 it('renders the deck around the slides', () => {

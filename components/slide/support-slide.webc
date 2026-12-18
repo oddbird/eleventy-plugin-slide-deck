@@ -12,6 +12,8 @@
   );
 
   const buildImgSlide = (slide) => {
+    // Work on a copy: the same slide data can render on more than one page.
+    slide = { ...slide };
     slide.title = slide.title || `CanIUse ${slide.caniuse}`;
     slide.img = `https://caniuse.bitsofco.de/image/${slide.caniuse}.jpg`;
     slide.alt = slide.alt || slide.title;
@@ -24,6 +26,8 @@
   }
 
   const buildWebCSlide = (slide) => {
+    // Work on a copy: the same slide data can render on more than one page.
+    slide = { ...slide };
     const name = slide.title || slide.support;
     delete slide.title;
 
