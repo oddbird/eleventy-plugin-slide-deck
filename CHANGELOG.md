@@ -8,6 +8,8 @@
   are no longer in the npm package.
 - Fix: `<error-slide>` sets the slide `id`, like the other slide layouts.
 - Fix: Support `slide.diff` for non-language-specific code diffs.
+- Fix: Create a `structuredClone()` of the slide deck before rendering,
+  to avoid accidentally altering the original deck.
 - Internal: Add Vitest unit tests and build snapshot tests,
   and run them in CI.
   The demo site moves from `test/` to `demo/`.

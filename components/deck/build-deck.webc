@@ -6,7 +6,7 @@
     'key-control': this.keyControl,
     'follow-active': this.followActive,
   })"
-  :@slides="this.slides"
+  :@slides="structuredClone(this.slides)"
 >
   <slot></slot>
 

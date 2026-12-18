@@ -8,7 +8,7 @@ layout: template
   :@slide-view="this.slideView"
   :@key-control="this.keyControl"
   :@follow-active="this.followActive"
-  :@slides="this.slideDeck"
+  :@slides="this.slideDeck || this.srcDoc.data.slideDeck"
 >
   <default-slide
     webc:if="this.slotTest"
