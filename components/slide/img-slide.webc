@@ -8,6 +8,7 @@
   :@src="slideImg(this.slide.img)"
   :@credit="this.slide.credit"
   :style="slideStyles(this.slide, ['fit', 'position'])"
+  :@slide="this.slide"
 >
   <img
     :src="this.src"

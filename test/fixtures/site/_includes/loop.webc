@@ -1,0 +1,8 @@
+<!-- The custom loop from the README, without <build-deck>.
+  `srcDoc` is the page that shared-copy.webc paginates over. -->
+<template
+  webc:nokeep
+  webc:for="slide of (this.slideDeck || this.srcDoc.data.slideDeck)"
+>
+  <render-slide webc:nokeep :@slide="slide"></render-slide>
+</template>

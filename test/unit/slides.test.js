@@ -20,6 +20,7 @@ describe('buildSlides layout', () => {
     ['quote', { quote: 'Hi', pen: 'https://codepen.io/a/pen/b' }],
     ['pen', { pen: 'https://codepen.io/a/pen/b', css: 'a {}' }],
     ['code', { 'diff-js': '+ x', img: 'a.jpg' }],
+    ['code', { diff: '+ x', img: 'a.jpg' }],
     ['split', { img: 'a.jpg', md: 'Text' }],
     ['image', { img: 'a.jpg', url: 'https://example.com' }],
     ['default', { title: 'Title', url: 'https://example.com' }],
@@ -116,6 +117,21 @@ describe('buildSlides citation', () => {
 
   it('keeps a cite that the slide sets', () => {
     expect(buildOne({ name: 'Mia', cite: 'Custom' }).cite).toBe('Custom');
+  });
+});
+
+describe('buildSlides input', () => {
+  it('does not change the slide data', () => {
+    const slides = [{ title: 'Page slide' }, { series: 'intro' }];
+    const knownSeries = { intro: [{ name: 'Mia' }] };
+    const before = structuredClone({ slides, knownSeries });
+    const buildFn = (slide) => {
+      slide.extra = true;
+      return slide;
+    };
+
+    buildSlides({ slides, knownSeries, buildFn });
+    expect({ slides, knownSeries }).toEqual(before);
   });
 });
 

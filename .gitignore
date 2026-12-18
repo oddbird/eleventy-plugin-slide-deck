@@ -1,4 +1,5 @@
-_site
+_site/
+.11ty-image-cache/
 
 # Logs
 logs

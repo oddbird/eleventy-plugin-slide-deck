@@ -8,6 +8,10 @@ slides:
     title: Some code
     css: |
       a { color: red; }
+  - id: diff
+    diff: |
+      - old line
+      + new line
   - id: split
     img: photo.jpg
     alt: A photo

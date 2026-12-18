@@ -1,0 +1,13 @@
+---js
+{
+  layout: 'loop.webc',
+  pagination: {
+    data: 'collections.slideDeck',
+    size: 1,
+    alias: 'srcDoc',
+    before: (pages) => pages.filter((page) => page.url === '/shared/'),
+  },
+  permalink: '/shared/copy/',
+  eleventyExcludeFromCollections: true,
+}
+---

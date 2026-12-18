@@ -19,8 +19,10 @@ const pages = Object.fromEntries(
 // Snapshot names come from the build output, so a missing page or slide
 // does not fail a snapshot (Vitest only writes a new one).
 const expected = {
-  '/deck/': ['default', 'code', 'split', 'image', 'quote', 'error'],
+  '/deck/': ['default', 'code', 'diff', 'split', 'image', 'quote', 'error'],
   '/talk/': ['deck-default'],
+  '/shared/': ['pen', 'demo', 'todo', 'source', 'caniuse', 'url'],
+  '/shared/copy/': ['pen', 'demo', 'todo', 'source', 'caniuse', 'url'],
 };
 
 const slideItem = /<slide-item\b[\s\S]*?<\/slide-item>/g;
@@ -51,6 +53,16 @@ it('builds each fixture page with the expected slides', () => {
   );
 
   expect(built).toEqual(expected);
+});
+
+// #50: a layout must not change the shared slide data.
+it.each(['/shared/', '/shared/copy/'])('renders each pen and demo link and embed once on %s', (url) => {
+  const count = (text) => pages[url].split(text).length - 1;
+
+  expect(count('>present</a>')).toBe(1);
+  expect(count('>permalink</a>')).toBe(1);
+  expect(count('<iframe code-pen')).toBe(1);
+  expect(count('<iframe src="https://example.com/demo/"')).toBe(1);
 });
 
 it('renders the deck around the slides', () => {

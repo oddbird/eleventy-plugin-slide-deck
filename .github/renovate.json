@@ -26,6 +26,11 @@
       "description": "Keep Node on an LTS line. Raise this when the next even-numbered major becomes LTS.",
       "matchDepNames": ["node"],
       "allowedVersions": "<27"
+    },
+    {
+      "description": "Stay on the markdown-it major that @11ty/eleventy depends on, so consumers install one copy and slides render like the rest of the site. Raise this when Eleventy moves to markdown-it 15.",
+      "matchDepNames": ["markdown-it"],
+      "allowedVersions": "<15"
     }
   ]
 }

@@ -117,9 +117,10 @@ export const buildSlides = ({slides, knownSlides, knownSeries, buildFn}) =>
       : item.series || [item];
 
     const merged = expanded.map((item) => {
+      // Work on a copy: page slides and known series are shared data.
       let slide = (item.known)
         ? mergeFromSource(knownSlides, item, 'known')
-        : item;
+        : { ...item };
 
       if (typeof buildFn === 'function') slide = buildFn(slide);
       if (!slide.layout) slide.layout = slideType(slide);

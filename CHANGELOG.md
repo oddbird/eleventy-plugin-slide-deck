@@ -1,4 +1,4 @@
-## v0.10.2 - 2026-12-18
+## v0.11.0 - 2026-12-18
 
 - New: Support `slide.diff` for non-language-specific code diffs.
 - Fix: Add `markdown-it` to the package dependencies.
@@ -8,8 +8,9 @@
   Repository tool files (such as `.github/` and `.vscode/`)
   are no longer in the npm package.
 - Fix: `<error-slide>` sets the slide `id`, like the other slide layouts.
-- Fix: Create a `structuredClone()` of the slide deck before rendering,
-  to avoid accidentally altering the original deck.
+- Fix: Building and rendering a slide no longer changes the slide data.
+  Before this fix, a deck that rendered on more than one page
+  could repeat content, such as the CodePen and demo links (#50).
 - Internal: Add Vitest unit tests and build snapshot tests,
   and run them in CI.
   The demo site moves from `test/` to `demo/`.
