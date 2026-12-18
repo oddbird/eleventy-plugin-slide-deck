@@ -1,5 +1,6 @@
-## UNRELEASED
+## v0.10.2 - 2026-12-18
 
+- New: Support `slide.diff` for non-language-specific code diffs.
 - Fix: Add `markdown-it` to the package dependencies.
   The plugin imports it, but it was only installed
   as a dependency of another package.
@@ -7,7 +8,6 @@
   Repository tool files (such as `.github/` and `.vscode/`)
   are no longer in the npm package.
 - Fix: `<error-slide>` sets the slide `id`, like the other slide layouts.
-- Fix: Support `slide.diff` for non-language-specific code diffs.
 - Fix: Create a `structuredClone()` of the slide deck before rendering,
   to avoid accidentally altering the original deck.
 - Internal: Add Vitest unit tests and build snapshot tests,
