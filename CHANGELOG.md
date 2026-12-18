@@ -1,5 +1,8 @@
 ## UNRELEASED
 
+- Breaking: Update `markdown-it` to v15.
+  If you set `markdownIt: { linkify: true }`,
+  text without a scheme (such as `example.com`) is no longer linked.
 - Fix: Add `markdown-it` to the package dependencies.
   The plugin imports it, but it was only installed
   as a dependency of another package.
