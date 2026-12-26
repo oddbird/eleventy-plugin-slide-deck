@@ -38,13 +38,13 @@
     "@oddbird/browser-support": "^0.1.2",
     "@oddbird/slide-deck": "^0.2.1",
     "doxray": "^0.11.0",
-    "markdown-it": "^14.3.3"
+    "markdown-it": "^14.4.0"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.8",
+    "@11ty/eleventy": "3.2.0",
     "@11ty/eleventy-img": "7.1.1",
     "@11ty/eleventy-plugin-webc": "0.11.2",
-    "js-yaml": "5.6.0",
+    "js-yaml": "5.6.1",
     "lite-youtube-embed": "0.4.0",
     "markdown-it-mark": "4.0.0",
     "vitest": "5.1.2"
